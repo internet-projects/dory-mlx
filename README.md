@@ -103,3 +103,5 @@ From the vLLM implementation of Dory (vllm-project/vllm PR 60149), cross-checked
 ## License
 
 Code: Apache-2.0 (see `LICENSE`). The model weights are NVIDIA's, under OpenMDW-1.1; see NVIDIA's model card. Credit: Paris Michalas, Partner, NetProjects (Internet Projects Ltd).
+
+Made by NetProjects™ (https://netprojects.com/). Also from us: NetGenuine™, an AI text detector that says "Not sure" when it can't tell ([product page](https://netprojects.com/netgenuine-ai-detection)).
